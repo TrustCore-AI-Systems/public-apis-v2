@@ -4,6 +4,12 @@ Search **2,697 public APIs** and **97 MCP servers** offline. Filter the communit
 
 [Downloadable HTML](dist/index.html) · [51 categories](directory/README.md) · [MCP directory](directory/mcp-servers.md) · [Catalog JSON](data/catalog.json) · [Test report](TEST_RESULTS.md) · [Suomeksi](ALOITA.md)
 
+### ☕ Support this free tool
+
+Enjoy this tool? Buy me a coffee to support its development. Contributions are optional.
+
+<a href="https://buymeacoffee.com/fastlanedev"><img src="https://raw.githubusercontent.com/TrustCore-AI-Systems/repo-galaxy/main/assets/buy-me-a-coffee.png" width="312" alt="Buy me a coffee"></a>
+
 ![API Atlas in dark mode with category filters, API cards and an offline search box](docs/API-Atlas-v2-preview.jpg)
 
 ## Start in your browser
