@@ -1,4 +1,0 @@
-* text=auto eol=lf
-*.ttf binary
-*.jpg binary
-third_party/* -text
