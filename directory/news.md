@@ -1,0 +1,38 @@
+# News
+
+[All categories](README.md) · [Project](../README.md)
+
+These links open third-party pages. Fields reflect the community snapshot and may be outdated.
+
+| API | Description | Auth | HTTPS | CORS | Source |
+| --- | --- | --- | --- | --- | --- |
+| [Associated Press](https://developer.ap.org/) | Search for news and metadata from Associated Press | apiKey | yes | unknown | [L2244](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2244) |
+| [Chronicling America](http://chroniclingamerica.loc.gov/about/api/) | Provides access to millions of pages of historic US newspapers from the Library of Congress | none | no | unknown | [L2245](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2245) |
+| [Currents](https://currentsapi.services/) | Real-time and historical global news with multilingual support | apiKey | yes | yes | [L2246](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2246) |
+| [Daily Digest](https://dailydigest.com/developers/) | News stories grouped across outlets, with outlet counts, owners, coverage speed and timelines | apiKey | yes | yes | [L2247](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2247) |
+| [daily.dev](https://docs.daily.dev/public-api/) | Developer news feeds, posts, bookmarks, tags and search from daily.dev | apiKey | yes | no | [L2248](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2248) |
+| [DataCube AI](https://www.datacubeai.space/en/tools/ai-news-api) | Daily curated AI industry news, funding rounds and trends in 8 languages | none | yes | no | [L2249](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2249) |
+| [Feedbin](https://github.com/feedbin/feedbin-api) | RSS reader | OAuth | yes | unknown | [L2250](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2250) |
+| [Florida Man](https://github.com/juliayxhuang/florida-man-api#readme) | Static JSON dataset of 10,000+ Florida Man headlines by date | none | yes | yes | [L2251](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2251) |
+| [GNews](https://gnews.io/) | Search for news from various sources | apiKey | yes | yes | [L2252](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2252) |
+| [Graphs for Coronavirus](https://corona.dnsforfamily.com/api.txt) | Each Country separately and Worldwide Graphs for Coronavirus. Daily updates | none | yes | yes | [L2253](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2253) |
+| [Inshorts News](https://github.com/cyberboysumanjay/Inshorts-News-API) | Provides news from inshorts | none | yes | unknown | [L2254](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2254) |
+| [MarketAux](https://www.marketaux.com/) | Live stock market news with tagged tickers + sentiment and stats JSON API | apiKey | yes | yes | [L2255](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2255) |
+| [Mediastack](https://mediastack.com) | Free, Simple REST API for Live News &amp; Blog Articles | apiKey | yes | unknown | [L2243](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2243) |
+| [Monitor the Situation](https://monitor-the-situation.com/developers) | Live world events geolocated from news, agencies and X posts, with severity and sources | apiKey | yes | yes | [L2256](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2256) |
+| [New York Times](https://developer.nytimes.com/) | The New York Times Developer Network | apiKey | yes | unknown | [L2257](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2257) |
+| [News](https://newsapi.org/) | Headlines currently published on a range of news sources and blogs | apiKey | yes | unknown | [L2258](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2258) |
+| [NewsData](https://newsdata.io/docs) | News data API for live-breaking news and headlines from reputed  news sources | apiKey | yes | unknown | [L2259](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2259) |
+| [Newsflash](https://newsflash.sh/docs) | Deduplicated news events from 260+ sources with corroboration/confidence scores for AI agents | apiKey | yes | no | [L2260](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2260) |
+| [NewsMesh](https://newsmesh.co/docs) | Premium news data from thousands of sources | apiKey | yes | no | [L2261](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2261) |
+| [NewsX](https://rapidapi.com/machaao-inc-machaao-inc-default/api/newsx/) | Get or Search Latest Breaking News with ML Powered Summaries 🤖 | apiKey | yes | unknown | [L2262](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2262) |
+| [Noozra](https://noozra.com/api) | Free news headlines from 200+ curated RSS sources | none | yes | yes | [L2263](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2263) |
+| [NPR One](http://dev.npr.org/api/) | Personalized news listening experience from NPR | OAuth | yes | unknown | [L2264](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2264) |
+| [Scoopkit](https://scoopkit.dev) | AI-industry news deduplicated into structured events with a versioned category taxonomy | apiKey | yes | yes | [L2265](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2265) |
+| [Spaceflight News](https://spaceflightnewsapi.net) | Spaceflight related news 🚀 | none | yes | yes | [L2266](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2266) |
+| [The Guardian](http://open-platform.theguardian.com/) | Access all the content the Guardian creates, categorised by tags and section | apiKey | yes | unknown | [L2267](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2267) |
+| [The Old Reader](https://github.com/theoldreader/api) | RSS reader | apiKey | yes | unknown | [L2268](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2268) |
+| [TheNews](https://www.thenewsapi.com/) | Aggregated headlines, top story and live news JSON API | apiKey | yes | yes | [L2269](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2269) |
+| [Trove](https://trove.nla.gov.au/about/create-something/using-api) | Search through the National Library of Australia collection of 1000s of digitised newspapers | apiKey | yes | unknown | [L2270](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md#L2270) |
+
+Adapted from [public-apis at aadbc8c1](https://github.com/public-apis/public-apis/blob/aadbc8c1ca992dd853fe93dfb79d0eae3aad7552/README.md) · [MIT license](../third_party/PUBLIC-APIS-LICENSE.txt) · Copyright (c) 2022 public-apis.

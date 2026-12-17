@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="dark light">
+<meta name="description" content="Search public APIs and MCP servers offline, save a shortlist and compare requirements.">
+<title>API Atlas v2 · Public API explorer</title>
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Atlas;src:url(data:font/ttf;base64,%%REGULAR%%) format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:Atlas;src:url(data:font/ttf;base64,%%BOLD%%) format('truetype');font-weight:700;font-display:swap}
+%%CSS%%
+</style>
+</head>
+<body>
+<a href="#results" class="skip" id="skip">Skip to results</a>
+<header><div class="shell head">
+<button class="brand" data-act="home" aria-label="API Atlas v2"><span class="logomark" id="logo"></span><span>API Atlas</span><span class="version">v2</span></button>
+<nav id="nav" aria-label="Directory"></nav><div class="utility" id="utility"></div>
+</div></header>
+<main>
+<section class="hero" id="hero">
+<div class="shell hero-wrap">
+<canvas id="sky" width="1720" height="548" aria-hidden="true"></canvas>
+<div class="hero-info">
+<h1 id="title"></h1>
+<p id="caption"></p>
+<div id="searchbar" role="search">
+<span id="magnifier"></span>
+<input id="search" autocapitalize="off" autocomplete="off" spellcheck="false" type="search" maxlength="160" placeholder="Search APIs, categories or keywords">
+<button id="search-clear" data-act="clear-search" class="iconbtn" hidden></button><kbd id="slash">/</kbd>
+</div>
+</div></div></section>
+<div class="shell workspace" id="workspace">
+<aside id="sidebar">
+<div class="sidehead"><h2 id="category-heading"></h2><button class="iconbtn" id="cat-toggle" data-act="toggle-cat"></button></div>
+<div class="catfind" id="catfind" hidden><input id="category-search" type="search" maxlength="60" autocomplete="off"></div>
+<div id="cats" class="categories"></div>
+</aside>
+<section id="results" tabindex="-1" aria-labelledby="title">
+<div class="toolbar" id="toolbar"></div>
+<div id="filter-summary" class="summary" hidden></div>
+<div id="entries"></div>
+<div id="pager"></div>
+</section>
+</div>
+</main>
+<footer><div class="shell foot" id="foot"></div></footer>
+<div id="tray" hidden></div>
+<dialog id="modal" aria-labelledby="modal-title"></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<div id="count-live" class="sr" role="status" aria-live="polite"></div>
+<noscript>Enable JavaScript to search offline, or use the Markdown and JSON directories in the project.</noscript>
+<script id="bundle" type="application/json">%%BUNDLE%%</script>
+<script>
+%%CORE%%
+%%SKY%%
+%%APP%%
+</script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+{
+  "Animals": [
+    "paw-print",
+    "Eläimet"
+  ],
+  "Anime": [
+    "sparkles",
+    "Anime"
+  ],
+  "Anti-Malware": [
+    "shield-check",
+    "Haittaohjelmien torjunta"
+  ],
+  "Art & Design": [
+    "palette",
+    "Taide ja muotoilu"
+  ],
+  "Authentication & Authorization": [
+    "key-round",
+    "Tunnistautuminen ja valtuutus"
+  ],
+  "Blockchain": [
+    "blocks",
+    "Lohkoketjut"
+  ],
+  "Books": [
+    "book-open",
+    "Kirjat"
+  ],
+  "Business": [
+    "briefcase-business",
+    "Liiketoiminta"
+  ],
+  "Calendar": [
+    "calendar-days",
+    "Kalenteri"
+  ],
+  "Cloud Storage & File Sharing": [
+    "cloud",
+    "Pilvitallennus ja tiedostot"
+  ],
+  "Continuous Integration": [
+    "git-merge",
+    "Jatkuva integraatio"
+  ],
+  "Cryptocurrency": [
+    "bitcoin",
+    "Kryptovaluutat"
+  ],
+  "Currency Exchange": [
+    "coins",
+    "Valuuttakurssit"
+  ],
+  "Data Validation": [
+    "badge-check",
+    "Tietojen tarkistus"
+  ],
+  "Development": [
+    "code-xml",
+    "Ohjelmistokehitys"
+  ],
+  "Dictionaries": [
+    "book-a",
+    "Sanakirjat"
+  ],
+  "Documents & Productivity": [
+    "files",
+    "Asiakirjat ja tuottavuus"
+  ],
+  "Email": [
+    "mail",
+    "Sähköposti"
+  ],
+  "Entertainment": [
+    "popcorn",
+    "Viihde"
+  ],
+  "Environment": [
+    "leaf",
+    "Ympäristö"
+  ],
+  "Events": [
+    "ticket",
+    "Tapahtumat"
+  ],
+  "Finance": [
+    "chart-no-axes-combined",
+    "Talous"
+  ],
+  "Food & Drink": [
+    "utensils",
+    "Ruoka ja juoma"
+  ],
+  "Games & Comics": [
+    "gamepad-2",
+    "Pelit ja sarjakuvat"
+  ],
+  "Geocoding": [
+    "map-pin",
+    "Paikkatiedot"
+  ],
+  "Government": [
+    "landmark",
+    "Julkishallinto"
+  ],
+  "Health": [
+    "heart-pulse",
+    "Terveys"
+  ],
+  "Jobs": [
+    "briefcase",
+    "Työpaikat"
+  ],
+  "Machine Learning": [
+    "brain-circuit",
+    "Koneoppiminen ja tekoäly"
+  ],
+  "Music": [
+    "audio-lines",
+    "Musiikki"
+  ],
+  "News": [
+    "newspaper",
+    "Uutiset"
+  ],
+  "Open Data": [
+    "database",
+    "Avoin data"
+  ],
+  "Open Source Projects": [
+    "git-fork",
+    "Avoin lähdekoodi"
+  ],
+  "Patent": [
+    "scale",
+    "Patentit"
+  ],
+  "Personality": [
+    "smile",
+    "Persoonallisuus"
+  ],
+  "Phone": [
+    "phone",
+    "Puhelimet"
+  ],
+  "Photography": [
+    "camera",
+    "Valokuvaus"
+  ],
+  "Programming": [
+    "braces",
+    "Ohjelmointi"
+  ],
+  "Science & Math": [
+    "atom",
+    "Tiede ja matematiikka"
+  ],
+  "Security": [
+    "shield",
+    "Tietoturva"
+  ],
+  "Shopping": [
+    "shopping-bag",
+    "Ostokset"
+  ],
+  "Social": [
+    "messages-square",
+    "Sosiaalinen media"
+  ],
+  "Sports & Fitness": [
+    "trophy",
+    "Urheilu ja kuntoilu"
+  ],
+  "Test Data": [
+    "flask-conical",
+    "Testidata"
+  ],
+  "Text Analysis": [
+    "text-search",
+    "Tekstianalyysi"
+  ],
+  "Tracking": [
+    "package",
+    "Seuranta"
+  ],
+  "Transportation": [
+    "tram-front",
+    "Liikenne"
+  ],
+  "URL Shorteners": [
+    "link",
+    "Linkkien lyhennys"
+  ],
+  "Vehicle": [
+    "car",
+    "Ajoneuvot"
+  ],
+  "Video": [
+    "clapperboard",
+    "Video"
+  ],
+  "Weather": [
+    "cloud-sun",
+    "Sää"
+  ]
+}
