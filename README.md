@@ -2,7 +2,11 @@
 
 Search **2,697 public APIs** and **97 MCP servers** offline. Filter the community directory by access requirements, compare up to four listings and export the results for your project.
 
-[Downloadable HTML](dist/index.html) · [51 categories](directory/README.md) · [MCP directory](directory/mcp-servers.md) · [Catalog JSON](data/catalog.json) · [Test report](TEST_RESULTS.md) · [Suomeksi](ALOITA.md)
+**[Download the offline app](https://github.com/TrustCore-AI-Systems/public-apis-v2/raw/refs/heads/downloads-v2.0.0/API-Atlas-v2-browser.zip)** · **[Download the full project](https://github.com/TrustCore-AI-Systems/public-apis-v2/raw/refs/heads/downloads-v2.0.0/public-apis-v2.zip)** · [v2.0.0 release notes](https://github.com/TrustCore-AI-Systems/public-apis-v2/releases/tag/v2.0.0)
+
+Unzip the browser package and open `API-Atlas-v2.html`. Choose **FI** for Finnish. [All 26 local tests passed](TEST_RESULTS.md) · [Download checksums](https://github.com/TrustCore-AI-Systems/public-apis-v2/blob/downloads-v2.0.0/SHA256SUMS)
+
+[Single HTML file](dist/index.html) · [51 categories](directory/README.md) · [MCP directory](directory/mcp-servers.md) · [Catalog JSON](data/catalog.json) · [Test report](TEST_RESULTS.md) · [Suomeksi](ALOITA.md)
 
 ### ☕ Support this free tool
 
@@ -14,7 +18,7 @@ Enjoy this tool? Buy me a coffee to support its development. Contributions are o
 
 ## Start in your browser
 
-Download `dist/index.html` and open the saved file in a modern browser. GitHub displays the source on the file page. Use its download control to save the HTML. All data, scripts, fonts and icons are bundled. The browser directory needs no server, account, API key or installation.
+If you prefer the single file, download `dist/index.html` and open it in a modern browser. GitHub displays the source on the file page. Use its download control to save the HTML. All data, scripts, fonts and icons are bundled. The browser directory needs no server, account, API key or installation.
 
 1. Press `/` to focus search. Try `Open-Meteo`, `weather`, `sää` or a provider domain. Each word must match. Search covers names, descriptions, domains, categories and MCP transport or registry names. English and Finnish category names work in both interface languages. Press Escape in search to clear it.
 2. Choose **No key + CORS**. This applies all three conditions together — no authentication, HTTPS marked yes and CORS marked yes. It returns **770 listings** in this snapshot. Try the [Weather](directory/weather.md) category with the same filter for **13** candidates.
